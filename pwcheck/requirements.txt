@@ -1,0 +1,7 @@
+flask>=3.0
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+joblib>=1.3
+# The model files were saved with scikit-learn 1.6.1; keep the same version
+scikit-learn==1.6.1
